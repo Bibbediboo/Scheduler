@@ -1,0 +1,187 @@
+html, body {
+	height: 100%;
+	margin: 0;
+}
+
+body {
+	background: #303030;
+	min-height: 100dvh;
+	display: flex;
+	justify-content: center;
+	align-items: stretch;
+	overflow: hidden;
+	margin: 0;
+}
+
+.pagecontainer {
+	box-sizing: border-box;
+	background: #a0a0a0;
+	max-width: 1000px;
+	width: calc(100% - 2rem);
+	height: calc(100% - 2rem);
+	margin: 1rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.toggle_results_btn {
+	height:100%;
+	width: 100%;
+	display: block;
+	background: #333355;
+}
+
+.votingtable{
+	margin: 1rem;
+	width: calc(100% - 2rem);
+	height: 100%;
+	font-size: 18px;
+	background: #555566;
+	color: #ddddd0;
+	border-collapse: collapse;
+}
+
+.votingtable-header tr {
+	height: 3rem;
+	font-size: 32px;
+}
+
+.votingtable-header {
+	background: #333355;
+}
+
+.timeslot-label {
+	background: #222244;
+	text-align: center;
+}
+
+td {
+	text-align: center;
+	font-size: 24px;
+}
+
+.timeslot-btn {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	transition: background 0.3s;
+	font-size: 16px;
+	cursor: pointer;
+	color: #ddddd0;
+	height: calc(100% - 1rem);
+	width:  calc(100% - 1rem);
+	border-radius: 2rem;
+	margin: .3rem;
+
+	background: #333355;
+}
+
+.timeslot-btn-result {
+	background: linear-gradient(
+		to right,
+		var(--left-color, blue) 50%,
+		#333355 50%
+	);
+}
+
+.timeslot-btn input[type="checkbox"] { display: none; }
+
+.timeslot-btn:has(input:checked) {
+	background: var(--right-color);
+	outline: 4px solid var(--border-color, orange);
+}
+
+.timeslot-btn:has(input:checked).timeslot-btn-result {
+	background: linear-gradient(
+		to right,
+		var(--left-color, blue) 50%,
+		var(--right-color, orange) 50%
+	);
+	outline: 4px solid var(--border-color, orange);
+}
+
+.timeslot-btn-excluded {
+	background: linear-gradient(
+		to right,
+		black 50%,
+		#333355 50%
+	);
+}
+
+.timeslot-btn:has(input:checked).timeslot-btn-excluded {
+	background: linear-gradient(
+		to right,
+		black 50%,
+		var(--right-color, orange) 50%
+	);
+	outline: 4px solid var(--border-color, orange);
+}
+
+.timeslot-btn input + span {
+	background: black;
+	padding: .8rem;
+	border-radius: 2rem;
+	display: none;
+}
+
+.timeslot-btn span {
+	display: none;
+}
+
+.timeslot-btn-result span {
+	display: block;
+}
+
+.blurb {
+	display: inline-block;
+	margin-right: 6px;
+	font-weight: 600;
+	width: 4rem;
+	text-shadow:
+		-1px -1px 0 black,
+		 1px -1px 0 black,
+		-1px  1px 0 black,
+		 1px  1px 0 black;
+}
+
+.blurbKlaus::before {
+	content: "● K";
+	color: #803ca1;
+}
+
+.blurbSascha::before {
+	content: "● Sa";
+	color: #68a3e5;
+}
+
+.blurbSibi::before {
+	content: "● Sb";
+	color: #eda338;
+}
+
+.blurbSimon::before {
+	content: "● Sm";
+	color: #109856;
+}
+
+.blurbStefan::before {
+	content: "● St";
+	color: #e6f13d;
+}
+
+.blurbs {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-125%, -50%);
+	text-align: left;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+	font-size: 24px;
+}
+
+

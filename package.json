@@ -1,0 +1,14 @@
+{
+  "name": "rehearsal-scheduler",
+  "version": "1.0.0",
+  "description": "A band rehearsal poll web app",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Stefan Gatzlaff",
+  "license": "MIT",
+  "dependencies": {}
+}
