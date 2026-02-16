@@ -1,0 +1,8 @@
+{
+    "PORT": 3003,
+    "ADMINS":[{
+        "NAME": "admin",
+        "pw": "admin",
+        "__comment": "TODO encrypt" 
+    }]
+}
